@@ -81,7 +81,7 @@ When a task is specifically support-documentation ingestion, use `z-support-doc-
 
 ## Load Specialist Skills When Required
 
-- Load `z-knowledge-routing` when the authoritative destination is unclear or more than one home is plausible.
+- Load `z-knowledge-routing` when the authoritative destination is unclear. For a governed Z-Knowledge record, also use its Knowledge-Lane and Topic Selection rules even when the destination is known. The [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) gives the current filing rules. Check the lane's Name-Key first, then the Topic-Name within that lane.
 - Load `z-code-allocation` before any governed lookup, reservation, confirmation, failure, or status check for an authoritative record code.
 - Load `z-notion-knowledge-publish` before creating, moving, or materially updating a governed Notion record.
 - Load `z-wiki-research` for substantial source-backed wiki research, conflicting evidence, important verification, or a durable wiki synthesis.
