@@ -38,6 +38,8 @@ Read `references/capture-decision.md` before creating a new record.
 - Combine related notes when one coherent record is more useful than several fragments.
 - Keep distinct records when their owners, purposes, audiences, evidence standards, or lifecycles differ.
 - Use the current schema, template, naming rules, and required fields of the selected destination.
+- For batch reviews and consolidation, read the publishing skill's `references/record-review-and-completion.md`. Preserve the original Creator, source content and page identity; use the current editor in meta with the previous editor's line and replacement note retained. A new code request does not authorize creating a replacement page.
+- When Jack gives a reusable correction, record the lesson through the available governed skill-improvement process and identify where it was saved. Prefer an improvement to the owning shared skill over another overlapping skill. A local proposal is not proof of GitHub publication or team installation.
 
 ## Use Memory As Supporting Context
 
@@ -46,6 +48,7 @@ Read `references/memory-layer-routing.md` when an active memory provider, local 
 - Use the agent's active memory provider when prior context may help the assignment.
 - Follow the organization's current provider inventory for assignments, banks, collections, sharing, privacy, and write rules.
 - Treat provider recall and local agent memory as supporting context, not final authority.
+- When repairing an authorized memory entry, isolate its exact ID and own content. Never paste neighboring list results into it or add claims supported only by an assistant progress message. Update in place and verify the whole entry; truncated retrieval is incomplete verification.
 - Verify important or changeable information against the live system or authoritative record before durable publication.
 - Allow the active provider's approved automatic capture or retain process to evaluate useful context from every assignment, including reviews, research, diagnosis, planning, and ordinary questions.
 - When an explicit memory update will improve continuity, save the substantive facts, decisions, corrections, ownership, status, and next action with a source link. A memory update does not authorize publication or changes in another system.
@@ -111,5 +114,6 @@ Report records created, updated, combined, reused, or deliberately not created; 
 ## Governance and Operational Records
 
 The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-record-knowledge-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
+
 
 
