@@ -12,9 +12,9 @@ Update a suitable existing record when the new information adds or changes at le
 
 Do not update it for wording-only repetition, incidental mentions, raw logs, or information already represented accurately.
 
-## Authorized Quick Swipes
+## Authorized Quick-Swipes
 
-For ZedBiz, Jack's explicit save instruction or approved save inbox is enough to preserve a small source item in Quick Swipes. Search for its source first; reuse an existing capture rather than duplicate it. Do not reject the requested save because it is small or does not justify a full subject record. Quick Swipes codes are optional indefinitely.
+For ZedBiz, Jack's explicit save instruction or approved save inbox is enough to preserve a small source item in Quick-Swipes. Search for its source first; reuse an existing capture rather than duplicate it. Do not reject the requested save because it is small or does not justify a full subject record. Quick-Swipes codes are optional indefinitely.
 
 The new-record gates below govern substantive records and derivatives, including new People, Tools, Business, Ventures and Knowledge-Library records. They do not force every saved snippet into that process. Follow the live Record SOP and publishing rules for the destination.
 
