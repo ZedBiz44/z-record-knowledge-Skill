@@ -20,12 +20,12 @@ The user's requested scope controls whether durable systems may be changed.
 
 Knowledge capture supports the assignment; it never expands the assignment's authority.
 
-## ZedBiz Quick Swipes
+## ZedBiz Quick-Swipes
 
 - Jack's direct save instruction authorizes the small source capture. Search for the same source first and preserve useful source text and attribution; the substantive-record gates below must not veto an authorized quick save.
-- Resolve the current Quick Swipes destination from [Content-Master-Databases](https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3). Z-Codes there are optional indefinitely. A blank code is valid, not work awaiting Edith; keep an existing valid code.
-- Use the publishing skill's [Quick Swipes rules](https://github.com/ZedBiz44/z-notion-knowledge-publish-Skill/blob/main/references/quick-swipes.md) for fields, copies, moves and subject links. Do not require numeric lane or topic allocation for an ordinary swipe.
-- Apply the durable-record gates to a new subject record, collection, synthesis or other substantive derivative. A substantive record outside Quick Swipes needs its own governed code or the authorized outside-agent handoff. Links and copied snippets do not make the source swipe require a code.
+- Resolve the current Quick-Swipes destination from [Content-Master-Databases](https://app.notion.com/p/38ca3e33d58181dd98e4fb8ab31ce3c3). Z-Codes there are optional indefinitely. A blank code is valid, not work awaiting Edith; keep an existing valid code.
+- Use the publishing skill's [Quick-Swipes rules](https://github.com/ZedBiz44/z-notion-knowledge-publish-Skill/blob/main/references/quick-swipes.md) for fields, copies, moves and subject links. Do not require numeric lane or topic allocation for an ordinary swipe.
+- Apply the durable-record gates to a new subject record, collection, synthesis or other substantive derivative. A substantive record outside Quick-Swipes needs its own governed code or the authorized outside-agent handoff. Links and copied snippets do not make the source swipe require a code.
 
 ## Decide Whether Durable Capture Is Justified
 
@@ -34,7 +34,7 @@ Read `references/capture-decision.md` before creating a new record.
 - For Z-Knowledge work, search only the approved Z-Knowledge Content databases. The requested deliverable selects Page-Type. Do not create a Brief merely because one does not already exist.
 - For other durable systems, search the relevant authoritative location before creating.
 - Update a suitable existing record when the information materially improves it.
-- Create a new substantive record only when every new-record gate passes. An authorized Quick Swipes source capture follows the lightweight path above.
+- Create a new substantive record only when every new-record gate passes. An authorized Quick-Swipes source capture follows the lightweight path above.
 - Do not create records for acknowledgements, passing mentions, duplicated discussion, unsupported speculation, secrets, raw transient logs, or disposable intermediate work.
 
 ## Build The Record
@@ -91,7 +91,7 @@ When a task is specifically support-documentation ingestion, use `z-support-doc-
 
 ## Load Specialist Skills When Required
 
-- Load `z-knowledge-routing` when the authoritative destination is unclear. For a substantive governed Z-Knowledge record, also use its Knowledge-Lane and Topic Selection rules even when the destination is known. Ordinary Quick Swipes do not need allocator or registry work. The [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) gives the current filing rules. Check the lane's Name-Key first, then the Topic-Name within that lane.
+- Load `z-knowledge-routing` when the authoritative destination is unclear. For a substantive governed Z-Knowledge record, also use its Knowledge-Lane and Topic Selection rules even when the destination is known. Ordinary Quick-Swipes do not need allocator or registry work. The [Z-Knowledge-Database-Record-SOP](https://app.notion.com/p/38ca3e33d58180319f0eeada4cf5d5fc) gives the current filing rules. Check the lane's Name-Key first, then the Topic-Name within that lane.
 - Load `z-code-allocation` before any governed lookup, reservation, confirmation, failure, or status check for an authoritative record code.
 - Load `z-notion-knowledge-publish` before creating, moving, or materially updating a governed Notion record.
 - Load `z-wiki-research` for substantial source-backed wiki research, conflicting evidence, important verification, or a durable wiki synthesis.
