@@ -2,6 +2,13 @@
 
 This repository is the technical source of truth for `z-record-knowledge`, which determines whether lasting knowledge is justified, builds an accurate record, and routes it to an appropriate authoritative store.
 
+## Maintained Notion SOP
+
+- [Z-Record-Knowledge-Skill-SOP](https://app.notion.com/p/3a3a3e33d58180f996e6f1d26659e673)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## When to Use This Skill
 
 - Create, improve, research, or store a reusable record whose value extends beyond the immediate task.
